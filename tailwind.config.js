@@ -1,0 +1,24 @@
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    container: {
+      center: true,
+      padding: "2rem",
+      screens: {
+        "2xl": "1400px",
+      },
+    },
+    extend: {
+      colors: {
+        coral: {
+          500: '#FF6B6B',
+          600: '#EE5A5A',
+        }
+      }
+    },
+  },
+  plugins: [],
+};

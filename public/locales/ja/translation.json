@@ -1,0 +1,14 @@
+{
+  "app_name": "Japan Events",
+  "nav": {
+    "home": "ホーム",
+    "events": "イベント",
+    "login": "ログイン",
+    "register": "登録",
+    "dashboard": "ダッシュボード",
+    "post_event": "イベント投稿",
+    "logout": "ログアウト"
+  },
+  "home": {
+    "hero_title": "日本の最高のイベントを発見",
+    "hero_subtitle": "伝統的な

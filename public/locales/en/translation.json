@@ -1,0 +1,26 @@
+{
+  "app_name": "Japan Events",
+  "nav": {
+    "home": "Home",
+    "events": "Events",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "post_event": "Post Event",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero_title": "Discover Japan's Best Events",
+    "hero_subtitle": "From traditional festivals to modern tech meetups",
+    "search_placeholder": "Search events...",
+    "featured_events": "Featured Events",
+    "browse_by_city": "Browse by City"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2024 Japan Events Aggregator. All rights reserved."
+  }
+}
